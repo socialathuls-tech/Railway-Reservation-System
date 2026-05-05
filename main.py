@@ -24,7 +24,7 @@ def book_ticket():
 
     seats -= 1
     print("Ticket booked! Your Booking ID:", booking_id)
-
+print("Ticket booked successfully!")
 def view_ticket():
     bid = int(input("Enter Booking ID: "))
     if bid in bookings:
